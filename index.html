@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zaibatsu RichText Studio V1.0 — The Global Studio Update</title><style>
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Zaibatsu RichText Studio V1.0.2 — Audio Playback Hotfix</title><style>
 *{box-sizing:border-box}body{--bg:#13151a;--panel:#20232b;--ink:#eef0f5;--muted:#a4a9b5;--line:#373b46;--accent:#c34455;margin:0;background:var(--bg);color:var(--ink);font:15px system-ui,sans-serif}body.light{--bg:#eef0f4;--panel:#fff;--ink:#222632;--muted:#626977;--line:#d5d9e1}header{display:flex;align-items:center;gap:12px;padding:18px 24px;border-bottom:1px solid var(--line)}header strong{font-size:20px}small,.muted{color:var(--muted)}.logo{background:var(--accent);color:white;padding:10px 15px;border-radius:10px;font-weight:bold}.spacer{flex:1}main{display:grid;grid-template-columns:210px minmax(0,1fr) 320px;gap:16px;padding:20px;max-width:1500px;margin:auto}section,aside{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:16px;min-width:0}h2{font-size:16px;margin:0 0 14px}button,select,input,textarea{font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:7px;padding:9px}button{cursor:pointer}button:hover,button.active{border-color:var(--accent)}button.primary{background:var(--accent);color:white;border:0}button:disabled{opacity:.45;cursor:not-allowed}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:10px 0}.profiles button{display:block;width:100%;text-align:left;margin:8px 0}.profiles small{float:right}label{display:block;margin:10px 0}input[type=checkbox]{accent-color:var(--accent)}#editor,textarea{width:100%;min-height:230px;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:16px;white-space:pre-wrap;overflow-wrap:anywhere;outline:none}#editor:focus{border-color:var(--accent)}#preview{background:#15171c;color:white;padding:24px 14px;min-height:110px;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--bg);padding:12px;border-radius:8px;font-size:12px}progress{width:100%;accent-color:var(--accent)}hr{border:0;border-top:1px solid var(--line);margin:18px 0}.good{color:#42b984}.bad{color:#e86b77}.warn{color:#d7a64c}footer{text-align:center;padding:20px;color:var(--muted)}#float{position:fixed;z-index:10;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:5px;box-shadow:0 5px 20px #0005}#float[hidden],[hidden]{display:none!important}@media(max-width:950px){main{grid-template-columns:180px 1fr}main>aside:last-child{grid-column:1/-1}}@media(max-width:620px){main{display:block;padding:10px}main>*{margin-bottom:12px}header{padding:12px;flex-wrap:wrap}.profiles{display:flex;gap:5px}.profiles button{font-size:12px}.profiles small{float:none;display:block}#editor{min-height:160px}}
 
 body{--bg:#171819;--panel:#202122;--line:#383a3c;--accent:#b94b55;font-size:14px}body.light{--bg:#f6f6f5;--panel:#fff;--line:#d9d9d7;--ink:#242525;--muted:#626568}header{max-width:1440px;margin:auto;padding:22px 28px}header strong{font-size:21px;letter-spacing:-.5px}.brand-sub{font-weight:400;color:var(--muted)}main{max-width:1440px;grid-template-columns:minmax(0,1.65fr) minmax(280px,1fr);gap:20px;padding:0 28px 24px}.workspace{grid-column:1/-1;display:flex;align-items:center;gap:20px;background:transparent;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:12px 0;position:relative}.workspace>h2,.workspace>hr{display:none}.profiles{display:flex;gap:6px;flex:1}.profiles button{width:auto;margin:0;padding:10px 16px;border:0;background:transparent;border-radius:4px}.profiles button.active{background:var(--panel);box-shadow:inset 0 -2px var(--accent)}.prefs{position:relative}.prefs[open]{background:var(--panel);padding:12px;border:1px solid var(--line);border-radius:5px}.prefs h2{display:none}summary{cursor:pointer;color:var(--muted)}section,aside{border-radius:5px;padding:20px}.editor-panel{background:var(--panel)}.inspector{align-self:start}button,select,input,textarea{border-radius:4px;padding:8px 10px}button.active{background:var(--panel);border-color:var(--accent)}#editor,textarea{min-height:260px;border-radius:3px;font-size:17px;line-height:1.65}#tools{border-block:1px solid var(--line);padding:4px 0 12px;margin-bottom:12px}#fontSearch{width:125px}#font{max-width:190px}#preview{min-height:150px;display:block;padding:28px 20px;border-radius:3px;font-size:18px;line-height:1.5}pre{border-radius:3px;min-height:55px;user-select:all}#float{border-radius:4px}.budget{height:7px;background:var(--line);display:flex;overflow:hidden;border-radius:2px}.budget div{height:100%}#textBar{background:#7898b7}#tagBar{background:#aa83b9}.legend{font-size:11px}#strokeWidth,#alpha{width:65px}#recent button{font-size:11px}footer{font-size:12px} @media(max-width:850px){main{grid-template-columns:1fr;padding:0 16px 16px}.workspace{flex-wrap:wrap;gap:8px}.inspector{grid-column:auto}header{padding:16px}.profiles{flex-wrap:wrap}}@media(max-width:480px){main{display:block}.profiles button{padding:8px}.workspace{display:flex}.brand-sub{display:block}section,aside{padding:12px}#editor{min-height:180px}}
@@ -224,7 +224,7 @@ body[data-view] input[type=checkbox]{width:18px;height:18px;accent-color:var(--a
 <div id="preview" hidden aria-hidden="true"></div>
 <div id="previewStage" class="preview-stage"><div id="comparisonView" hidden><span id="compareBeforeLabel" data-en="Before" data-th="ก่อน">Before</span><canvas id="beforeCanvas" aria-label="Captured before preview"></canvas></div><div class="preview-current"><span id="compareAfterLabel" hidden data-en="After" data-th="หลัง">After</span><canvas id="liveCanvas" role="img" aria-label="Character text preview"></canvas></div></div>
 <div class="preview-actions"><button id="captureBefore" data-en="Capture before" data-th="บันทึกภาพก่อนแก้">Capture before</button><button id="compareToggle" disabled data-en="Compare" data-th="เปรียบเทียบ">Compare</button><button id="previewFull" data-en="Expand" data-th="ขยาย">Expand</button><button id="previewExport" class="primary" data-en="PNG" data-th="PNG">PNG</button></div>
-<div id="previewMessage" role="status" class="muted"></div><div id="previewReadability" class="preview-info"></div><div id="previewBudgets"></div><p class="muted" data-en="Independent simulation · layout, font and distance are approximate." data-th="แบบจำลองอิสระ · ตำแหน่ง ฟอนต์ และระยะเป็นค่าประมาณ">Independent simulation · layout, font and distance are approximate.</p><hr><h2 data-en="Compatibility" data-th="ความเข้ากันได้">Compatibility</h2><div id="checks"></div><button id="v8Open" class="v8-open" data-en="Compatibility &amp; byte tools" data-th="เครื่องมือตรวจสอบและไบต์">Compatibility &amp; byte tools</button><hr><h2 data-en="Recommendations" data-th="ข้อแนะนำ">Recommendations</h2><div id="tips"></div><div id="optimizationHint" class="muted"></div></aside></main><footer data-en="Unofficial Zaibatsu community tool · V1.0 · No server required" data-th="เครื่องมือชุมชน Zaibatsu (ไม่เป็นทางการ) · V1.0 · ไม่ต้องใช้เซิร์ฟเวอร์">Unofficial Zaibatsu community tool · V1.0 · No server required</footer>
+<div id="previewMessage" role="status" class="muted"></div><div id="previewReadability" class="preview-info"></div><div id="previewBudgets"></div><p class="muted" data-en="Independent simulation · layout, font and distance are approximate." data-th="แบบจำลองอิสระ · ตำแหน่ง ฟอนต์ และระยะเป็นค่าประมาณ">Independent simulation · layout, font and distance are approximate.</p><hr><h2 data-en="Compatibility" data-th="ความเข้ากันได้">Compatibility</h2><div id="checks"></div><button id="v8Open" class="v8-open" data-en="Compatibility &amp; byte tools" data-th="เครื่องมือตรวจสอบและไบต์">Compatibility &amp; byte tools</button><hr><h2 data-en="Recommendations" data-th="ข้อแนะนำ">Recommendations</h2><div id="tips"></div><div id="optimizationHint" class="muted"></div></aside></main><footer data-en="Unofficial Zaibatsu community tool · V1.0.2 · No server required" data-th="เครื่องมือชุมชน Zaibatsu (ไม่เป็นทางการ) · V1.0.2 · ไม่ต้องใช้เซิร์ฟเวอร์">Unofficial Zaibatsu community tool · V1.0.2 · No server required</footer>
 <dialog id="v7Dialog" class="studio-dialog v7-dialog">
  <div class="dialog-head"><h2 data-en="Advanced tools" data-th="เครื่องมือขั้นสูง">Advanced tools</h2><button id="v7Close" aria-label="Close">×</button></div>
  <div class="v7-tabs" role="group" aria-label="Advanced tools">
@@ -1685,14 +1685,14 @@ $('v9Checkpoint').onclick=()=>{v9Checkpoint('manual');v9RenderRecovery()};
 $('v9Emergency').onclick=()=>v6Export('backup');
 $('v9Damaged').onclick=()=>{if(v6StorageBlocked&&typeof v6Disk==='string')v6Download('Zaibatsu-unreadable-workspace.txt',v6Disk,'text/plain')};
 function v9Report(){let used=null;try{used=0;for(const key of [V6_KEY,V9_RECOVERY_KEY,'zaibatsu-library-v04','zaibatsu-v08-compatibility'])used+=bytes(localStorage.getItem(key)||'')}catch{used=null}
- return {version:'1.0',editorMs:+v9Metrics.edit.toFixed(2),diagnosticsMs:+v9Metrics.diagnostics.toFixed(2),previewMs:+v9Metrics.preview.toFixed(2),saveMs:+v9Metrics.save.toFixed(2),editorUpdates:v9Metrics.updates,previewRenders:v9Metrics.renders,previewSkipped:v9Metrics.skipped,storageWrites:v9Metrics.writes,fonts:{loaded:[...fontJobs.values()].filter(j=>['web','embedded','imported'].includes(j.state)).length,loading:[...fontJobs.values()].filter(j=>j.state==='loading').length,fallback:[...fontJobs.values()].filter(j=>j.state==='fallback').length,imported:v8Imported.size},trackedStorageBytes:used,storageBlocked:v6StorageBlocked,unsaved:v6Dirty,offline:navigator.onLine===false,recoveryCount:v9AllRecovery().length}}
+ return {version:'1.0.2',editorMs:+v9Metrics.edit.toFixed(2),diagnosticsMs:+v9Metrics.diagnostics.toFixed(2),previewMs:+v9Metrics.preview.toFixed(2),saveMs:+v9Metrics.save.toFixed(2),editorUpdates:v9Metrics.updates,previewRenders:v9Metrics.renders,previewSkipped:v9Metrics.skipped,storageWrites:v9Metrics.writes,fonts:{loaded:[...fontJobs.values()].filter(j=>['web','embedded','imported'].includes(j.state)).length,loading:[...fontJobs.values()].filter(j=>j.state==='loading').length,fallback:[...fontJobs.values()].filter(j=>j.state==='fallback').length,imported:v8Imported.size},trackedStorageBytes:used,storageBlocked:v6StorageBlocked,unsaved:v6Dirty,offline:navigator.onLine===false,recoveryCount:v9AllRecovery().length}}
 function v9RenderMetrics(){const r=v9Report(),grid=$('v9MetricGrid'),rows=$('v9MetricRows');grid.replaceChildren();rows.replaceChildren();for(const [label,val] of [[tr('Editor update','อัปเดตตัวแก้ไข'),r.editorMs+' ms'],[tr('Preview render','เรนเดอร์ตัวอย่าง'),r.previewMs+' ms'],[tr('Diagnostics','ตรวจสอบ'),r.diagnosticsMs+' ms'],[tr('Storage write','บันทึกข้อมูล'),r.saveMs+' ms']]){const d=v6El('div','');d.append(v6El('small',label,'muted'),v6El('strong',val));grid.append(d)}
  for(const [l,v] of [[tr('Updates / renders / skipped','อัปเดต / เรนเดอร์ / ข้าม'),[r.editorUpdates,r.previewRenders,r.previewSkipped].join(' / ')],[tr('Loaded / loading / failed font jobs','ฟอนต์โหลดแล้ว / กำลังโหลด / ล้มเหลว'),[r.fonts.loaded,r.fonts.loading,r.fonts.fallback].join(' / ')],[tr('Tracked local storage','พื้นที่ข้อมูลที่ติดตาม'),r.trackedStorageBytes===null?'—':(r.trackedStorageBytes/1024).toFixed(1)+' KB'],[tr('Storage writes','จำนวนบันทึก'),String(r.storageWrites)],[tr('Recovery checkpoints','จุดกู้คืน'),String(r.recoveryCount)],[tr('Storage','พื้นที่จัดเก็บ'),r.storageBlocked?tr('Unavailable','ไม่พร้อม'):r.unsaved?tr('Unsaved','ยังไม่บันทึก'):tr('Saved','บันทึกแล้ว')]]){const d=v6El('div','');d.append(v6El('small',l,'muted'),v6El('strong',v));rows.append(d)}
 }
 $('v9OpenDiagnostics').onclick=()=>{prefs.open=false;v9RenderMetrics();$('v9DiagnosticsDialog').showModal()};
 $('v9DiagRefresh').onclick=v9RenderMetrics;
 $('v9CopyReport').onclick=async()=>{const data=JSON.stringify(v9Report(),null,2);try{await navigator.clipboard.writeText(data);$('v9DiagMessage').textContent=tr('Copied','คัดลอกแล้ว')}catch{$('v9DiagMessage').textContent=tr('Clipboard unavailable; use Download report','คัดลอกไม่ได้ ใช้ดาวน์โหลดรายงาน')}};
-$('v9DownloadReport').onclick=()=>v6Download('Zaibatsu-diagnostics-v1.0.json',JSON.stringify(v9Report(),null,2),'application/json');
+$('v9DownloadReport').onclick=()=>v6Download('Zaibatsu-diagnostics-v1.0.2.json',JSON.stringify(v9Report(),null,2),'application/json');
 for(const id of ['v9RecoveryDialog','v9DiagnosticsDialog'])$(id).querySelector('[data-close]').onclick=()=>$(id).close();
 const v9OldTranslate=translate;translate=function(){v9OldTranslate();v9NetworkStatus();if($('v9RecoveryDialog').open)v9RenderRecovery();if($('v9DiagnosticsDialog').open)v9RenderMetrics()};
 v9NetworkStatus();v9Diagnostics(true);pvQueue();
@@ -1722,18 +1722,123 @@ const T=k=>D[L][k]||k,oldTr=tr;
 const musicWords=[["Background music", "Play", "Pause", "Next track", "Volume", "Tap Play to start"], ["เพลงประกอบ", "เล่น", "หยุดชั่วคราว", "เพลงถัดไป", "ระดับเสียง", "กดเล่นเพื่อเริ่ม"], ["BGM", "再生", "一時停止", "次の曲", "音量", "再生を押してください"], ["背景音乐", "播放", "暂停", "下一首", "音量", "点击播放开始"], ["背景音樂", "播放", "暫停", "下一首", "音量", "點擊播放開始"], ["배경 음악", "재생", "일시 정지", "다음 곡", "볼륨", "재생을 눌러 시작"], ["Musik latar", "Putar", "Jeda", "Lagu berikutnya", "Volume", "Tekan Putar"], ["Nhạc nền", "Phát", "Tạm dừng", "Bài tiếp theo", "Âm lượng", "Nhấn Phát để bắt đầu"], ["Música de fondo", "Reproducir", "Pausar", "Siguiente pista", "Volumen", "Pulsa Reproducir"], ["Música de fundo", "Reproduzir", "Pausar", "Próxima faixa", "Volume", "Toque em Reproduzir"], ["Фоновая музыка", "Играть", "Пауза", "Следующий трек", "Громкость", "Нажмите Играть"], ["Musique de fond", "Lire", "Pause", "Piste suivante", "Volume", "Appuyez sur Lire"], ["Hintergrundmusik", "Abspielen", "Pause", "Nächster Titel", "Lautstärke", "Abspielen drücken"], ["Musika sa background", "I-play", "I-pause", "Susunod na kanta", "Lakas ng tunog", "Pindutin ang Play"], ["Muzik latar", "Main", "Jeda", "Lagu seterusnya", "Kelantangan", "Tekan Main"]];
 const musicKeys=['Background music','Play','Pause','Next track','Volume','Tap Play to start'];
 Object.keys(D).forEach((k,i)=>musicKeys.forEach((key,j)=>D[k][key]=musicWords[i][j]));
-const musicTracks=[{"name": "Airy Ambient Relax", "path": "music/1.mp3"}, {"name": "Warm Whoosh", "path": "music/2.mp3"}];
-const musicAudio=new Audio();musicAudio.preload='none';
-let musicIndex=Math.floor(Math.random()*musicTracks.length),musicVolume=0.3,musicUrl=null;
-try{const v=localStorage.getItem('zaibatsu-music-volume');if(v!==null&&Number.isFinite(+v))musicVolume=Math.max(0,Math.min(1,+v))}catch(e){}
+const musicTracks=[
+ {name:'Airy Ambient Relax',file:'1.mp3'},
+ {name:'Warm Whoosh',file:'2.mp3'}
+];
+const musicAudio=document.createElement('audio');
+musicAudio.preload='none';
+musicAudio.hidden=true;
+document.body.append(musicAudio);
+let musicIndex=Math.floor(Math.random()*musicTracks.length),musicVolume=.3,musicMuted=false;
+let musicIntent=false,musicState='idle',musicAttempt=0,musicPath=0,musicFailed=false,musicTimer=0,musicTried=false;
+try{
+ const v=localStorage.getItem('zaibatsu-music-volume');
+ if(v!==null&&Number.isFinite(+v))musicVolume=Math.max(0,Math.min(1,+v));
+ musicMuted=localStorage.getItem('zaibatsu-music-muted')==='true';
+}catch{}
 musicAudio.volume=musicVolume;
-function musicLoad(){if(musicUrl)URL.revokeObjectURL(musicUrl);const track=musicTracks[musicIndex];if(track.data){const raw=atob(track.data),bytes=new Uint8Array(raw.length);for(let i=0;i<raw.length;i++)bytes[i]=raw.charCodeAt(i);musicUrl=URL.createObjectURL(new Blob([bytes],{type:'audio/mpeg'}));musicAudio.src=musicUrl}else{musicUrl=null;musicAudio.src=track.path}}
-function musicRefresh(){let p=Q('#musicPlay'),n=Q('#musicName');if(p)p.textContent=T(musicAudio.paused?'Play':'Pause');if(n)n.textContent=musicTracks[musicIndex].name}
-function musicStart(){if(!musicAudio.src)musicLoad();musicAudio.play().catch(()=>{note(T('Tap Play to start'),'warning');musicRefresh()})}
-function musicNext(){let playing=!musicAudio.paused;musicIndex=(musicIndex+1)%musicTracks.length;musicLoad();if(playing)musicStart();musicRefresh()}
-musicAudio.addEventListener('ended',()=>{musicIndex=(musicIndex+1)%musicTracks.length;musicLoad();musicStart();musicRefresh()});
-for(let event of ['play','pause','error'])musicAudio.addEventListener(event,musicRefresh);
-function musicPanel(){let d=fold(body,'Background music');d.open=true;let n=make('p','',d);n.id='musicName';let r=make('div','row',d);let p=btn(r,'Play',null,()=>{if(musicAudio.paused)musicStart();else musicAudio.pause()});p.id='musicPlay';btn(r,'Next track',null,musicNext);let l=make('label','ctrl',d,T('Volume'));let slider=make('input','',l);slider.type='range';slider.min=0;slider.max=100;slider.value=Math.round(musicVolume*100);slider.setAttribute('aria-label',T('Volume'));let out=make('span','',l,slider.value+'%');slider.oninput=()=>{musicVolume=+slider.value/100;musicAudio.volume=musicVolume;out.textContent=slider.value+'%';try{localStorage.setItem('zaibatsu-music-volume',String(musicVolume))}catch(e){}};musicRefresh()}
+musicAudio.muted=musicMuted;
+const musicExtra=[
+ ['Mute','Unmute','Loading…','Audio unavailable. Check MP3 files and retry.','Playback blocked. Tap Play to retry.'],
+ ['ปิดเสียง','เปิดเสียง','กำลังโหลด…','โหลดเพลงไม่ได้ ตรวจไฟล์ MP3 แล้วลองใหม่','เบราว์เซอร์ไม่อนุญาตให้เล่น กดเล่นอีกครั้ง'],
+ ['ミュート','ミュート解除','読み込み中…','MP3を確認して再試行してください。','再生を押して再試行してください。'],
+ ['静音','取消静音','加载中…','无法播放，请检查MP3后重试。','播放被阻止，请重试。'],
+ ['靜音','取消靜音','載入中…','無法播放，請檢查MP3後重試。','播放受阻，請重試。'],
+ ['음소거','음소거 해제','불러오는 중…','MP3 파일을 확인하고 다시 시도하세요.','재생이 차단되었습니다. 다시 시도하세요.'],
+ ['Bisukan','Bunyikan','Memuat…','Periksa berkas MP3 lalu coba lagi.','Pemutaran diblokir. Tekan Putar lagi.'],
+ ['Tắt tiếng','Bật tiếng','Đang tải…','Kiểm tra MP3 và thử lại.','Phát bị chặn. Nhấn Phát để thử lại.'],
+ ['Silenciar','Activar sonido','Cargando…','Comprueba los MP3 e inténtalo de nuevo.','Reproducción bloqueada. Pulsa Reproducir.'],
+ ['Silenciar','Ativar som','Carregando…','Verifique os MP3 e tente novamente.','Reprodução bloqueada. Toque em Reproduzir.'],
+ ['Без звука','Включить звук','Загрузка…','Проверьте MP3 и повторите попытку.','Воспроизведение заблокировано. Нажмите Играть.'],
+ ['Couper le son','Rétablir le son','Chargement…','Vérifiez les MP3 et réessayez.','Lecture bloquée. Appuyez sur Lire.'],
+ ['Stumm','Ton einschalten','Laden…','MP3-Dateien prüfen und erneut versuchen.','Wiedergabe blockiert. Erneut Abspielen drücken.'],
+ ['I-mute','I-unmute','Naglo-load…','Suriin ang MP3 at subukan muli.','Na-block ang playback. Pindutin ang Play.'],
+ ['Senyapkan','Bunyikan','Memuat…','Semak MP3 dan cuba lagi.','Main balik disekat. Tekan Main semula.']
+];
+const musicExtraKeys=['Mute','Unmute','Loading…','Audio unavailable. Check MP3 files and retry.','Playback blocked. Tap Play to retry.'];
+Object.keys(D).forEach((k,i)=>musicExtraKeys.forEach((name,j)=>D[k][name]=musicExtra[i][j]));
+function musicSource(){
+ const file=musicTracks[musicIndex].file;
+ return new URL(musicPath?'./music/'+file:'./'+file,location.href).href;
+}
+function musicLabel(id,key){
+ const el=Q('#'+id);if(!el)return;
+ const span=el.querySelector('span');if(span){span.dataset.label=key;span.textContent=T(key)}
+ el.dataset.tip=key;el.setAttribute('aria-label',T(key));
+}
+function musicRefresh(){
+ musicLabel('musicPlay',musicIntent?'Pause':'Play');
+ musicLabel('musicMute',musicAudio.muted?'Unmute':'Mute');
+ const n=Q('#musicName');if(n)n.textContent=musicTracks[musicIndex].name;
+ const status=Q('#musicStatus');
+ if(status){status.textContent=musicState==='loading'?T('Loading…'):musicState==='error'?T('Audio unavailable. Check MP3 files and retry.'):musicState==='blocked'?T('Playback blocked. Tap Play to retry.'):musicState==='idle'?T('Tap Play to start'):'';status.hidden=!status.textContent}
+ const p=Q('#musicMute');if(p)p.setAttribute('aria-pressed',String(musicAudio.muted));
+ const slider=Q('#musicSlider'),out=Q('#musicVolume');if(slider)slider.value=Math.round(musicVolume*100);if(out)out.textContent=Math.round(musicVolume*100)+'%';
+}
+function musicClearTimer(){clearTimeout(musicTimer);musicTimer=0}
+function musicStop(state='paused'){
+ musicAttempt++;musicIntent=false;musicClearTimer();musicAudio.pause();musicState=state;musicRefresh();
+}
+function musicLoad(){
+ musicAudio.pause();
+ musicAudio.src=musicSource();
+ musicAudio.load();
+ musicFailed=false;musicTried=true;
+}
+function musicFailure(token,error){
+ if(token!==musicAttempt||!musicIntent)return;
+ if(error?.name==='NotAllowedError'){musicStop('blocked');return}
+ if(error?.name==='AbortError'&&!musicAudio.error){musicStop();return}
+ musicClearTimer();
+ if(musicPath===0){musicPath=1;musicPlay(true);return}
+ musicFailed=true;musicStop('error');
+}
+function musicPlay(reload=false){
+ const token=++musicAttempt;
+ musicClearTimer();musicIntent=true;musicState='loading';
+ if(reload||!musicTried||musicFailed||musicAudio.error){musicLoad()}
+ musicRefresh();
+ musicTimer=setTimeout(()=>musicFailure(token,new Error('Audio timeout')),15000);
+ try{musicAudio.play().then(()=>{
+  if(token!==musicAttempt)return;
+  musicClearTimer();musicState=musicAudio.paused?'paused':'playing';musicIntent=!musicAudio.paused;musicRefresh();
+ }).catch(error=>musicFailure(token,error))}
+ catch(error){musicFailure(token,error)}
+}
+function musicStart(){
+ if(musicIntent){musicStop();return}
+ const retry=musicFailed||!!musicAudio.error;
+ if(retry)musicPath=0;
+ musicPlay(retry);
+}
+function musicNext(){
+ const continuePlaying=musicIntent&&!musicAudio.ended;
+ musicStop();musicIndex=(musicIndex+1)%musicTracks.length;musicPath=0;musicTried=false;musicFailed=false;
+ if(continuePlaying)musicPlay(true);
+ else{musicAudio.removeAttribute('src');musicAudio.load();musicState='idle';musicRefresh()}
+}
+musicAudio.addEventListener('ended',()=>{
+ if(!musicIntent)return;
+ musicIndex=(musicIndex+1)%musicTracks.length;musicPath=0;musicPlay(true)
+});
+musicAudio.addEventListener('playing',()=>{if(musicIntent){musicClearTimer();musicState='playing';musicRefresh()}});
+musicAudio.addEventListener('pause',()=>{if(musicIntent&&musicAudio.paused&&!musicAudio.ended&&musicState==='playing'){musicStop()}});
+musicAudio.addEventListener('error',()=>{if(musicAudio.error&&musicIntent)musicFailure(musicAttempt,musicAudio.error)});
+musicAudio.addEventListener('waiting',()=>{if(musicIntent){musicState='loading';musicRefresh();musicClearTimer();const token=musicAttempt;musicTimer=setTimeout(()=>musicFailure(token,new Error('Audio timeout')),15000)}});
+function musicSave(){try{localStorage.setItem('zaibatsu-music-volume',String(musicVolume));localStorage.setItem('zaibatsu-music-muted',String(musicMuted))}catch{}}
+function musicPanel(){
+ const d=fold(body,'Background music');d.open=true;
+ const n=make('p','',d);n.id='musicName';
+ const r=make('div','row',d);
+ const p=btn(r,'Play',null,musicStart);p.id='musicPlay';
+ btn(r,'Next track',null,musicNext).id='musicNext';
+ btn(r,'Mute',null,()=>{musicMuted=!musicAudio.muted;musicAudio.muted=musicMuted;musicSave();musicRefresh()}).id='musicMute';
+ const l=make('label','ctrl',d,T('Volume')),slider=make('input','',l);slider.id='musicSlider';slider.type='range';slider.min=0;slider.max=100;slider.step=1;slider.setAttribute('aria-label',T('Volume'));
+ const out=make('span','',l);out.id='musicVolume';
+ slider.oninput=()=>{musicVolume=+slider.value/100;musicAudio.volume=musicVolume;musicSave();musicRefresh()};
+ const status=make('small','muted',d);status.id='musicStatus';status.setAttribute('role','status');musicRefresh();
+}
 
 tr=(a,b)=>L==='th'&&b?b:T(a);
 function make(tag,cls='',parent,txt){let el=document.createElement(tag);el.className=cls;if(parent)parent.append(el);if(txt!==undefined)el.textContent=txt;return el}
@@ -1817,7 +1922,7 @@ function panel(k){
  input.onkeydown=e=>{if(['ArrowDown','ArrowUp','Enter'].includes(e.key)){e.preventDefault();if(e.key==='Enter')Q('.chosen',r)?.click();else mark(e.key==='ArrowDown'?1:-1)}};input.oninput();input.focus();return
  }
  if(k==='Notifications'){unread=0;delete bell.dataset.count;bell.setAttribute('aria-label',T(k));if(!list.length)make('p','empty',body,T('No notifications'));else{btn(body,'Clear','trash',()=>{list=[];panel(k)});for(let n of list){let a=make('p','entry '+n.kind,body,n.msg);make('small','',a,new Date(n.at).toLocaleTimeString(L))}}btn(body,'Changelog','book-open',()=>panel('Changelog'));return}
- if(k==='Changelog'){make('h3','',body,'1.0.1  ·  Music & UI Hotfix');for(let s of ['Workspace','Commands','Notifications','Shortcuts','Font library','Language'])btn(body,s,null,()=>run(()=>s==='Font library'?act('openFonts'):panel(['Workspace','Language'].includes(s)?'Settings':s)));make('h3','',body,'0.9  ·  '+T('Data recovery')+' / '+T('Performance diagnostics'));return}
+ if(k==='Changelog'){make('h3','',body,'1.0.2  ·  Audio Playback Hotfix');for(let s of ['Workspace','Commands','Notifications','Shortcuts','Font library','Language'])btn(body,s,null,()=>run(()=>s==='Font library'?act('openFonts'):panel(['Workspace','Language'].includes(s)?'Settings':s)));make('h3','',body,'0.9  ·  '+T('Data recovery')+' / '+T('Performance diagnostics'));return}
  function control(n,type,v,fn,r=body){let l=make('label','ctrl',r,T(n)),el=make(Array.isArray(type)?'select':'input','',l);if(Array.isArray(type)){for(let a of type)el.add(new Option(Array.isArray(a)?a[1]:T(a),Array.isArray(a)?a[0]:a));el.value=v}else{el.type=type;if(type==='checkbox')el.checked=v;else el.value=v}el.onchange=()=>{fn(type==='checkbox'?el.checked:el.value);persist()};return el}
  control('Language',[['auto',T('System')],...Object.keys(D).map((x,i)=>[x,names[i]])],cfg.locale,v=>{cfg.locale=v;localize();panel(k);Q('select',body).focus()});
  control('Theme',['System','Dark','Light'],cfg.theme==='legacy'?B.classList.contains('light')?'Light':'Dark':cfg.theme,v=>{cfg.theme=v;appear();store()});
