@@ -1,0 +1,1 @@
+Open index.html via a web server. Music: Settings > Background music. Confirm redistribution rights before publishing. No automatic playback. Original V1.0 remains unchanged.
